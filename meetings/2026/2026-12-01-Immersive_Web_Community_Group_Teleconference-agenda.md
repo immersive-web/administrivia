@@ -2,7 +2,7 @@
 
 This agenda can be viewed and updated on [Github](https://github.com/immersive-web/administrivia/blob/main/meetings/2026/2026-12-01-Immersive_Web_Community_Group_Teleconference-agenda.md).
 
-If you would like to add an item to the agenda or volunteer to scribe please open a pull request against this agenda.
+If you would like to add an item to the agenda or volunteer to scribe please open a pull request against this agenda. [Minutes](https://www.w3.org/2026/12/01-immersive-web-minutes.html) are available through scribe.
 
 * [model-element#117 Environment map rotation](https://github.com/immersive-web/model-element/issues/117) [requested by cabanier](https://github.com/immersive-web/model-element/issues/117#issuecomment-6454534048)
 > Model element supports setting a environment map via the `environmentMap` attribute.
