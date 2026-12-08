@@ -4,12 +4,6 @@ This agenda can be viewed and updated on [Github](https://github.com/immersive-w
 
 If you would like to add an item to the agenda or volunteer to scribe please open a pull request against this agenda.
 
-* [webxr-gamepads-module#50 tracking Wide Review for Level1 CR](https://github.com/immersive-web/webxr-gamepads-module/issues/50) [requested by himorin](https://github.com/immersive-web/webxr-gamepads-module/issues/50#issuecomment-2444455881)
-> TAG needs-resolution has been resolved.
->one a11y comment copied into https://github.com/immersive-web/webxr-gamepads-module/issues/61
->ping security review request.
->
-> any action needs to be taken?
 
 * [layers#310 Add ability to foveate a render target](https://github.com/immersive-web/layers/issues/310) - cabanier
 > [three.js](https://threejs.org/) is moving to a [2 (or more) pass solution](https://github.com/mrdoob/three.js/pull/30387).
